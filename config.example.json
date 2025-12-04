@@ -1,0 +1,12 @@
+{
+  "company_name": "Acme Corp",
+  "primary_domain": "acme.com",
+  "secondary_domains": ["acmecorp.io", "acme-cloud.com"],
+  "known_ip_ranges": [],
+  "ai": {
+    "enabled": true,
+    "model": "gpt-4.1-nano",
+    "api_key": ""
+  }
+}
+
